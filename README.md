@@ -3,7 +3,7 @@
 **An Integrated Multi-Layer Network Defense System using Machine Learning, Intrusion Detection, and Automated Firewall Mitigation**
 
 > **Author:** Ahmed Mostafa Hussein  
-> **GitHub:** [ahhmedmostafaa](https://github.com/ahhmedmostafaa)
+> **GitHub:** [ahmedmostafahussein](https://github.com/ahmedmostafahussein)
 
 <br>
 
@@ -411,7 +411,7 @@ MIT License — © 2025 Ahmed Mostafa Hussein
 <a id="contact"></a>
 ## 📬 Contact
 
-- **GitHub:** [ahhmedmostafaa](https://github.com/ahhmedmostafaa)
-- **Website:** [ahhmedmostafaa.github.io/AI_Powered_Cybersecurity_Lab](https://ahhmedmostafaa.github.io/AI_Powered_Cybersecurity_Lab)
+- **GitHub:** [ahmedmostafahussein](https://github.com/ahmedmostafahussein)
+- **Website:** [ahmedmostafahussein.github.io/AI_Powered_Cybersecurity_Lab](https://ahmedmostafahussein.github.io/AI_Powered_Cybersecurity_Lab)
 - **LinkedIn:** [ahmedmostafahussein](https://www.linkedin.com/in/ahmedmostafahussein)
 - **Email:** a7medmostafa7777@gmail.com
