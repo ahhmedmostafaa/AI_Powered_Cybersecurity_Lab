@@ -496,66 +496,6 @@
       transform: translateY(-150%); transition: transform .25s var(--ease); }
     .skip-link:focus { transform: none; }
     main:focus { outline: none; }
-
-    /* ═══════════════ SPACING & RHYTHM (8px scale) ═══════════════ */
-    :root { --gap: 16px; --sec-y: clamp(56px, 8vw, 96px); }
-    .hero { padding: clamp(64px, 9vw, 104px) 24px clamp(56px, 7vw, 80px); }
-    .hero-badge { margin-bottom: 28px; }
-    .hero h1 { margin-bottom: 24px; }
-    .hero-sub { max-width: 620px; margin-bottom: 40px; text-wrap: pretty; }
-    .hero-cta { gap: var(--gap); }
-
-    /* hero stats: one glass panel, equal columns, soft fading dividers */
-    .hero-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; max-width: 780px; margin: 56px auto 0;
-      padding: 22px 8px; border: 1px solid var(--border-strong); border-radius: 20px;
-      background: color-mix(in srgb, var(--bg-primary) 55%, transparent);
-      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 10px 40px var(--glow); }
-    .hstat { position: relative; padding: 4px 12px; }
-    .hstat + .hstat::before { content: ''; position: absolute; left: 0; top: 10%; bottom: 10%; width: 1px;
-      background: linear-gradient(to bottom, transparent, var(--border-strong) 25%, var(--border-strong) 75%, transparent); }
-    .hstat-val { line-height: 1.2; margin-bottom: 4px; }
-    .hstat-label { letter-spacing: .3px; }
-    @media (max-width: 600px) {
-      .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 18px 0; padding: 20px 4px; margin-top: 44px; }
-      .hstat:nth-child(odd)::before { display: none; }
-      .hstat:nth-child(even)::before { display: block; }
-      .hstat-val { font-size: 24px; }
-    }
-
-    .metrics { padding: 56px 24px; }
-    .metrics-inner { gap: var(--gap); }
-    .metric-card { padding: 28px 16px; }
-
-    .section { padding: var(--sec-y) 24px; max-width: 1048px; }
-    .section-on-bg { padding: var(--sec-y) 24px; }
-    .section-label { margin-bottom: 16px; }
-    .section-title { line-height: 1.18; margin-bottom: 16px; text-wrap: balance; }
-    .section-sub { max-width: 620px; margin-bottom: 44px; text-wrap: pretty; }
-    @media (max-width: 600px) { .metrics, .section, .section-on-bg { padding-left: 20px; padding-right: 20px; } .section-sub { margin-bottom: 32px; } }
-
-    .results-grid, .tech-grid, .arch-layers { gap: var(--gap); }
-    .arch-wrapper { padding: 32px; }
-    .arch-layers { margin-top: 24px; }
-    .arch-box { padding: 22px 14px; }
-    .layer-card { padding: 18px; }
-    .result-card { padding: 28px 24px; }
-    .result-icon { margin-bottom: 18px; }
-    .tech-card { padding: 24px 12px; }
-    .about-card { padding: 40px; gap: 32px; }
-    .about-desc { margin-bottom: 24px; }
-    .about-links { gap: 12px; }
-    .tech-legend { margin-top: 32px; }
-    .nav-logo { white-space: nowrap; min-width: 0; }
-    @media (max-width: 420px) { .nav { padding: 0 16px; } .nav-logo { font-size: 13px; gap: 8px; } }
-    .footer { padding: 44px 24px; }
-    /* even grids: no orphan rows, no wrapping numbers */
-    .metric-val { white-space: nowrap; }
-    .metrics-inner { grid-template-columns: repeat(3, 1fr); }
-    .results-grid { grid-template-columns: repeat(3, 1fr); }
-    @media (max-width: 899px) { .results-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 719px) { .metrics-inner { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 500px) { .results-grid { grid-template-columns: 1fr; } .metric-val { font-size: 22px; } }
-    @media (max-width: 560px) { .arch-wrapper { padding: 20px; } .about-card { padding: 28px 20px; gap: 20px; } }
   </style>
 </head>
 <body>
@@ -604,14 +544,17 @@
     <button class="btn-secondary" onclick="document.getElementById('results').scrollIntoView({behavior:'smooth'})">
       <svg class="ic" aria-hidden="true"><use href="#i-chart-bar"/></svg> View Results
     </button>
-    <a class="btn-github" href="https://github.com/ahmedmostafahussein/AI_Powered_Cybersecurity_Lab" target="_blank" rel="noopener">
+    <a class="btn-github" href="https://github.com/ahhmedmostafaa/AI_Powered_Cybersecurity_Lab" target="_blank" rel="noopener">
       <svg class="ic" aria-hidden="true"><use href="#i-brand-github"/></svg> GitHub
     </a>
   </div>
   <div class="hero-stats">
     <div class="hstat"><span class="hstat-val" data-count="98.94" data-decimals="2" data-suffix="%">98.94%</span><span class="hstat-label">ML Accuracy</span></div>
+    <div class="hstat-sep"></div>
     <div class="hstat"><span class="hstat-val" data-count="872" data-suffix="ms">872ms</span><span class="hstat-label">Mean MTTM</span></div>
+    <div class="hstat-sep"></div>
     <div class="hstat"><span class="hstat-val" data-count="240" data-suffix="/240">240/240</span><span class="hstat-label">Trials Passed</span></div>
+    <div class="hstat-sep"></div>
     <div class="hstat"><span class="hstat-val" data-count="80" data-suffix="K">80K</span><span class="hstat-label">Dataset Samples</span></div>
   </div>
 </div>
@@ -764,7 +707,7 @@
           Built this system entirely from scratch — network topology design in GNS3, live dataset collection with Scapy (80,000 samples over 24 hours), XGBoost model training, Suricata/Zeek integration, and live adversarial validation across 240 independent trials. The result: a fully automated, sub-second threat mitigation system with zero human intervention.
         </div>
         <div class="about-links">
-          <a class="about-link" href="https://github.com/ahmedmostafahussein/AI_Powered_Cybersecurity_Lab" target="_blank" rel="noopener">
+          <a class="about-link" href="https://github.com/ahhmedmostafaa/AI_Powered_Cybersecurity_Lab" target="_blank" rel="noopener">
             <svg class="ic" aria-hidden="true"><use href="#i-brand-github"/></svg> GitHub Repo
           </a>
           <a class="about-link" href="https://www.linkedin.com/in/ahmedmostafahussein" target="_blank" rel="noopener">
